@@ -8,7 +8,7 @@ Manuel Vega Ulloa · diciembre de 2026
 
 Hay sistemas que cumplen todas las especificaciones y que nadie quiere usar. Este libro trata de esa distancia. Sigue a una distribuidora de ferretería inventada, en Guayaquil, desde un módulo de pedidos que nadie usa hasta uno que funciona en la calle, e incluye diez laboratorios con ChatGPT y Codex.
 
-**[Descargar el libro en PDF](que-funcione-de-verdad.pdf)** (80 páginas) o leerlo aquí por capítulos.
+**[Leer el libro en su sitio web](https://mangrovex.github.io/que-funcione-de-verdad/)**, [descargarlo en PDF](que-funcione-de-verdad.pdf) (80 páginas) o leerlo aquí por capítulos.
 
 ## Índice
 
@@ -50,6 +50,10 @@ Los archivos están en la carpeta [`laboratorios`](laboratorios). Para usarlos, 
 | 10. La vuelta completa | [14](libro/14-el-taller-de-hoy-chatgpt-y-codex.md) | Ambos | Una semana |
 
 Las respuestas están en [`soluciones.md`](laboratorios/soluciones.md). Intenta primero cada laboratorio por tu cuenta.
+
+## Sitio web
+
+El sitio se genera con `python3 sitio/construir.py` a partir de `libro/` y `laboratorios/`, y se publica en la rama `gh-pages`.
 
 ## Fuentes y derechos
 
