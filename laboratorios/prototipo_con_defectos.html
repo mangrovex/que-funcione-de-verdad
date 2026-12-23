@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pedido</title>
+<style>
+body{margin:0;font:14px/1.3 sans-serif;color:#333}
+main{max-width:430px;margin:0 auto;padding:12px}
+input{border:1px solid #ccc;padding:6px;outline:none}
+#buscar{width:95%}
+.fila{display:flex;justify-content:space-between;border-bottom:1px solid #ddd;padding:6px 0}
+.cant input{width:34px}
+.quitar{color:#aaa;cursor:pointer;font-size:11px;margin-left:6px}
+.nota{color:#aaa;font-size:12px}
+button{outline:none;background:#bbb;color:#fff;border:0;padding:5px 10px}
+</style>
+</head>
+<body>
+<main>
+<h3>Cliente 00418</h3>
+<input id="buscar" placeholder="Código">
+<div id="res"></div>
+<div id="lista"></div>
+<p class="nota">Total: <span id="total"></span></p>
+<button id="ok">Procesar</button>
+</main>
+<script>
+const PRODUCTOS=/*DATOS*/[{"codigo": "P01", "nombre": "Codo de presión PVC 1/2 pulgada", "corto": "Codo de media", "unidad": "caja de 50 unidades", "precio": 14.5, "apodos": ["codo de media", "codo chico"]}, {"codigo": "P02", "nombre": "Codo de presión PVC 3/4 pulgada", "corto": "Codo de tres cuartos", "unidad": "caja de 50 unidades", "precio": 19.8, "apodos": ["codo de tres cuartos"]}, {"codigo": "P03", "nombre": "Tubo PVC presión 1/2 pulgada, venta por paquete", "corto": "Tubo de media, paquete", "unidad": "paquete de 10 tiras", "precio": 38.0, "apodos": []}, {"codigo": "P04", "nombre": "Tubo PVC presión 1/2 pulgada", "corto": "Tubo de media", "unidad": "tira de 6 metros", "precio": 4.1, "apodos": ["tubo de media"]}, {"codigo": "P05", "nombre": "Tubo PVC presión 3/4 pulgada", "corto": "Tubo de tres cuartos", "unidad": "tira de 6 metros", "precio": 5.6, "apodos": []}, {"codigo": "P06", "nombre": "Adhesivo para PVC presión alta, secado rápido, 1/32 gal", "corto": "Pega para PVC", "unidad": "tarro de 1/32 de galón", "precio": 3.9, "apodos": ["pega azul", "pega de tubo"]}, {"codigo": "P07", "nombre": "Cinta de politetrafluoroetileno 12 mm", "corto": "Cinta de teflón", "unidad": "rollo suelto", "precio": 0.45, "apodos": ["teflon", "teflón"]}, {"codigo": "P08", "nombre": "Unión PVC presión 1/2 pulgada", "corto": "Unión de media", "unidad": "funda de 25 unidades", "precio": 6.2, "apodos": []}, {"codigo": "P09", "nombre": "Tee PVC presión 1/2 pulgada", "corto": "Te de media", "unidad": "funda de 25 unidades", "precio": 8.75, "apodos": ["te de media", "la te"]}, {"codigo": "P10", "nombre": "Válvula de bola 1/2 pulgada, manija roja", "corto": "Llave de paso de media", "unidad": "unidad", "precio": 5.25, "apodos": ["llave de paso", "llave roja"]}, {"codigo": "P11", "nombre": "Llave ajustable cromada 10 pulgadas", "corto": "Llave ajustable", "unidad": "unidad", "precio": 11.9, "apodos": ["llave inglesa", "llave de pico"]}, {"codigo": "P12", "nombre": "Manguera de jardín 1/2 pulgada", "corto": "Manguera de jardín", "unidad": "rollo de 25 metros", "precio": 16.4, "apodos": ["manguera verde"]}, {"codigo": "P13", "nombre": "Tubería corrugada eléctrica 1/2 pulgada", "corto": "Manguera para luz", "unidad": "rollo de 100 metros", "precio": 21.3, "apodos": ["manguera de luz", "manguera negra"]}, {"codigo": "P14", "nombre": "Cable flexible calibre 12 AWG", "corto": "Cable número 12", "unidad": "rollo de 100 metros", "precio": 62.0, "apodos": ["cable doce"]}, {"codigo": "P15", "nombre": "Cable flexible calibre 14 AWG", "corto": "Cable número 14", "unidad": "rollo de 100 metros", "precio": 41.5, "apodos": ["cable catorce"]}, {"codigo": "P16", "nombre": "Cinta aislante de vinilo negra 20 yardas", "corto": "Taipe negro", "unidad": "rollo suelto", "precio": 0.95, "apodos": ["taipe", "taype"]}, {"codigo": "P17", "nombre": "Tomacorriente doble polarizado", "corto": "Tomacorriente doble", "unidad": "unidad", "precio": 1.85, "apodos": []}, {"codigo": "P18", "nombre": "Interruptor simple", "corto": "Interruptor simple", "unidad": "unidad", "precio": 1.6, "apodos": ["switch", "apagador"]}, {"codigo": "P19", "nombre": "Boquilla de porcelana E27", "corto": "Boquilla", "unidad": "caja de 12 unidades", "precio": 9.6, "apodos": []}, {"codigo": "P20", "nombre": "Pintura látex interior blanco", "corto": "Látex blanco", "unidad": "caneca de 5 galones", "precio": 48.0, "apodos": ["pintura blanca"]}, {"codigo": "P21", "nombre": "Pintura esmalte sintético negro", "corto": "Esmalte negro", "unidad": "galón", "precio": 17.2, "apodos": []}, {"codigo": "P22", "nombre": "Brocha de cerda 3 pulgadas", "corto": "Brocha de tres", "unidad": "unidad", "precio": 2.4, "apodos": ["brocha"]}, {"codigo": "P23", "nombre": "Rodillo de felpa 9 pulgadas", "corto": "Rodillo", "unidad": "unidad", "precio": 3.7, "apodos": []}, {"codigo": "P24", "nombre": "Lija de agua grano 120", "corto": "Lija 120", "unidad": "paquete de 50 pliegos", "precio": 15.0, "apodos": ["lija de agua"]}, {"codigo": "P25", "nombre": "Tornillo autoperforante 1 pulgada", "corto": "Tornillo de una", "unidad": "caja de 500 unidades", "precio": 7.8, "apodos": ["tornillo de techo"]}, {"codigo": "P26", "nombre": "Clavo de acero 2 pulgadas", "corto": "Clavo de dos", "unidad": "libra", "precio": 1.35, "apodos": []}, {"codigo": "P27", "nombre": "Taco Fisher plástico número 8", "corto": "Taco número 8", "unidad": "funda de 100 unidades", "precio": 2.9, "apodos": ["taco fisher", "taco"]}, {"codigo": "P28", "nombre": "Silicón transparente multiuso", "corto": "Silicón", "unidad": "tubo de 280 ml", "precio": 3.6, "apodos": ["silicona", "pega transparente"]}, {"codigo": "P29", "nombre": "Pegamento de contacto", "corto": "Cemento de contacto", "unidad": "tarro de 1/4 de galón", "precio": 6.95, "apodos": ["pega amarilla", "cemento"]}, {"codigo": "P30", "nombre": "Broca para concreto 1/4 pulgada", "corto": "Broca de cuarto para concreto", "unidad": "unidad", "precio": 1.95, "apodos": []}];
+let pedido=[['P01',2],['P07',12],['P04',10]].map(([c,n])=>({p:PRODUCTOS.find(x=>x.codigo===c),n}));
+const $=id=>document.getElementById(id);
+function pintar(){
+  $('lista').innerHTML='';
+  pedido.forEach((l,i)=>{const d=document.createElement('div');d.className='fila';
+    d.innerHTML='<span></span><span class="cant"><input><span class="quitar">x</span></span>';
+    d.children[0].textContent=l.p.corto;
+    const e=d.querySelector('input');e.value=l.n;e.onchange=()=>{l.n=Number(e.value);total()};
+    d.querySelector('.quitar').onclick=()=>{pedido.splice(i,1);pintar()};
+    $('lista').append(d)});
+  total();
+}
+function total(){$('total').textContent=pedido.reduce((s,l)=>s+l.p.precio*l.n,0).toFixed(2)}
+$('buscar').onchange=()=>{const p=PRODUCTOS.find(x=>x.codigo===$('buscar').value);if(p){pedido.push({p,n:1});pintar()}else alert('Error 1042: dato no válido')};
+$('ok').onclick=()=>{pedido=[];pintar()};
+pintar();
+</script>
+</body>
+</html>

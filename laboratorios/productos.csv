@@ -1,0 +1,31 @@
+﻿codigo,nombre_tecnico,nombre_corto,unidad,precio_usd,apodos
+P01,Codo de presión PVC 1/2 pulgada,Codo de media,caja de 50 unidades,14.50,codo de media|codo chico
+P02,Codo de presión PVC 3/4 pulgada,Codo de tres cuartos,caja de 50 unidades,19.80,codo de tres cuartos
+P03,"Tubo PVC presión 1/2 pulgada, venta por paquete","Tubo de media, paquete",paquete de 10 tiras,38.00,
+P04,Tubo PVC presión 1/2 pulgada,Tubo de media,tira de 6 metros,4.10,tubo de media
+P05,Tubo PVC presión 3/4 pulgada,Tubo de tres cuartos,tira de 6 metros,5.60,
+P06,"Adhesivo para PVC presión alta, secado rápido, 1/32 gal",Pega para PVC,tarro de 1/32 de galón,3.90,pega azul|pega de tubo
+P07,Cinta de politetrafluoroetileno 12 mm,Cinta de teflón,rollo suelto,0.45,teflon|teflón
+P08,Unión PVC presión 1/2 pulgada,Unión de media,funda de 25 unidades,6.20,
+P09,Tee PVC presión 1/2 pulgada,Te de media,funda de 25 unidades,8.75,te de media|la te
+P10,"Válvula de bola 1/2 pulgada, manija roja",Llave de paso de media,unidad,5.25,llave de paso|llave roja
+P11,Llave ajustable cromada 10 pulgadas,Llave ajustable,unidad,11.90,llave inglesa|llave de pico
+P12,Manguera de jardín 1/2 pulgada,Manguera de jardín,rollo de 25 metros,16.40,manguera verde
+P13,Tubería corrugada eléctrica 1/2 pulgada,Manguera para luz,rollo de 100 metros,21.30,manguera de luz|manguera negra
+P14,Cable flexible calibre 12 AWG,Cable número 12,rollo de 100 metros,62.00,cable doce
+P15,Cable flexible calibre 14 AWG,Cable número 14,rollo de 100 metros,41.50,cable catorce
+P16,Cinta aislante de vinilo negra 20 yardas,Taipe negro,rollo suelto,0.95,taipe|taype
+P17,Tomacorriente doble polarizado,Tomacorriente doble,unidad,1.85,
+P18,Interruptor simple,Interruptor simple,unidad,1.60,switch|apagador
+P19,Boquilla de porcelana E27,Boquilla,caja de 12 unidades,9.60,
+P20,Pintura látex interior blanco,Látex blanco,caneca de 5 galones,48.00,pintura blanca
+P21,Pintura esmalte sintético negro,Esmalte negro,galón,17.20,
+P22,Brocha de cerda 3 pulgadas,Brocha de tres,unidad,2.40,brocha
+P23,Rodillo de felpa 9 pulgadas,Rodillo,unidad,3.70,
+P24,Lija de agua grano 120,Lija 120,paquete de 50 pliegos,15.00,lija de agua
+P25,Tornillo autoperforante 1 pulgada,Tornillo de una,caja de 500 unidades,7.80,tornillo de techo
+P26,Clavo de acero 2 pulgadas,Clavo de dos,libra,1.35,
+P27,Taco Fisher plástico número 8,Taco número 8,funda de 100 unidades,2.90,taco fisher|taco
+P28,Silicón transparente multiuso,Silicón,tubo de 280 ml,3.60,silicona|pega transparente
+P29,Pegamento de contacto,Cemento de contacto,tarro de 1/4 de galón,6.95,pega amarilla|cemento
+P30,Broca para concreto 1/4 pulgada,Broca de cuarto para concreto,unidad,1.95,
