@@ -29,7 +29,7 @@ img{max-width:100%;height:auto;display:block}
 .portada h1 span{display:block;color:var(--oro)}
 .portada .entrada{max-width:36em;font-size:clamp(1.15rem,1.6vw,1.4rem);line-height:1.55;margin:clamp(24px,4vh,44px) 0 28px}
 .acciones{display:flex;flex-wrap:wrap;gap:12px}
-.recorrido{background:var(--marino);color:var(--crema);padding:0 var(--borde) 90px;overflow:hidden}
+.recorrido{background:var(--marino);margin-top:-2px;position:relative;color:var(--crema);padding:0 var(--borde) 90px;overflow:hidden}
 .codo{position:relative;height:clamp(110px,17vh,170px);margin-left:0}
 .codo::before{content:"";position:absolute;left:0;top:44px;bottom:0;width:100vw;border:var(--tubo) solid var(--oro);border-right:0;border-bottom:0;border-top-left-radius:80px}
 .codo::after{content:"";position:absolute;left:-9px;bottom:0;width:calc(var(--tubo) + 18px);height:16px;background:var(--crema);border-radius:4px}
