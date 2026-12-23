@@ -4,7 +4,7 @@
 Uso:  python3 sitio/construir.py [carpeta_de_salida]     (por defecto: _sitio)
 Necesita pandoc, beautifulsoup4 y pillow.
 """
-import re, shutil, subprocess, sys, zipfile
+import hashlib, re, shutil, subprocess, sys, zipfile
 from html import escape
 from pathlib import Path
 from bs4 import BeautifulSoup
@@ -16,6 +16,8 @@ URL = "https://mangrovex.github.io/que-funcione-de-verdad/"
 REPO = "https://github.com/mangrovex/que-funcione-de-verdad"
 CC = "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
 TIT = "Que funcione de verdad"
+# Cambia cuando cambian el estilo o el código, para que nadie vea una versión guardada.
+VER = hashlib.sha1(b"".join((RAIZ / "sitio" / f).read_bytes() for f in ("estilo.css", "sitio.js"))).hexdigest()[:8]
 
 PARTES = [
     ("Entender", "Qué problema vale la pena resolver, y para quién.", range(1, 6)),
@@ -64,8 +66,8 @@ def pagina(titulo, desc, ruta, cuerpo, base, cap="", clase=""):
 <meta property="og:image:alt" content="Portada del libro {TIT}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="{base}fuentes/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{base}estilo.css">
-<script src="{base}sitio.js" defer></script>
+<link rel="stylesheet" href="{base}estilo.css?v={VER}">
+<script src="{base}sitio.js?v={VER}" defer></script>
 </head>
 <body{f' data-cap="{cap}"' if cap else ''}{f' class="{clase}"' if clase else ''}>
 <a class="saltar" href="#contenido">Ir al contenido</a>
