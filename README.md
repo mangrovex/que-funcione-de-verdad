@@ -55,4 +55,6 @@ Las respuestas están en [`soluciones.md`](laboratorios/soluciones.md). Intenta 
 
 Las ideas de otros autores se explican con palabras propias y se atribuyen en [Fuentes y créditos](libro/18-fuentes-y-creditos.md).
 
-© 2026 Manuel Vega Ulloa.
+© 2026 Manuel Vega Ulloa. El libro (en PDF y por capítulos), sus ilustraciones y los laboratorios se publican bajo la licencia [Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es) (CC BY-NC-SA 4.0). Puedes copiarlos y adaptarlos si citas al autor, enlazas la licencia, indicas los cambios, no los usas con fines comerciales y compartes tu versión con la misma licencia. El texto legal está en [`LICENSE`](LICENSE).
+
+La licencia no cubre las obras citadas ni las marcas y los nombres de productos, que pertenecen a sus titulares.
