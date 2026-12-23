@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Capítulo 8. Ponerle piel | Que funcione de verdad</title>
+<meta name="description" content="Jerarquía, contraste y accesibilidad para que la pantalla se entienda.">
+<meta name="author" content="Manuel Vega Ulloa">
+<meta name="theme-color" content="#0e2240">
+<link rel="canonical" href="https://mangrovex.github.io/que-funcione-de-verdad/libro/08-ponerle-piel.html">
+<link rel="icon" href="../icono.svg" type="image/svg+xml">
+<link rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_EC">
+<meta property="og:title" content="Capítulo 8. Ponerle piel | Que funcione de verdad">
+<meta property="og:description" content="Jerarquía, contraste y accesibilidad para que la pantalla se entienda.">
+<meta property="og:url" content="https://mangrovex.github.io/que-funcione-de-verdad/libro/08-ponerle-piel.html">
+<meta property="og:image" content="https://mangrovex.github.io/que-funcione-de-verdad/compartir.png">
+<meta property="og:image:alt" content="Portada del libro Que funcione de verdad">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../fuentes/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../estilo.css">
+<script src="../sitio.js" defer></script>
+</head>
+<body data-cap="08">
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<header class="barra oscuro">
+<a class="marca" href="../">Que funcione de verdad</a>
+<a href="../#capitulos">Capítulos</a>
+<a href="../#laboratorios">Laboratorios</a>
+<a class="opc" href="../que-funcione-de-verdad.pdf">PDF</a>
+<a class="opc" href="https://github.com/mangrovex/que-funcione-de-verdad">GitHub</a>
+</header>
+<main class="lectura" id="contenido"><nav class="indice" aria-label="En esta página"><p>En esta página</p><ol><li><a href="#tres-palabras-que-se-confunden">Tres palabras que se confunden</a></li><li><a href="#para-qué-sirve-el-diseño-visual">Para qué sirve el diseño visual</a></li><li><a href="#la-mirada-recorre-no-lee">La mirada recorre, no lee</a></li><li><a href="#ser-accesible-es-diseñar-bien">Ser accesible es diseñar bien</a></li><li><a href="#cuánta-fidelidad">Cuánta fidelidad</a></li><li><a href="#presentar-un-mockup-sin-naufragar">Presentar un mockup sin naufragar</a></li><li><a href="#de-las-pantallas-a-la-guía-de-estilo">De las pantallas a la guía de estilo</a></li></ol></nav><article class="capitulo"><h1 id="capítulo-8-ponerle-piel"><span>Capítulo 8</span>Ponerle piel</h1><details class="indice"><summary>En esta página</summary><ol><li><a href="#tres-palabras-que-se-confunden">Tres palabras que se confunden</a></li><li><a href="#para-qué-sirve-el-diseño-visual">Para qué sirve el diseño visual</a></li><li><a href="#la-mirada-recorre-no-lee">La mirada recorre, no lee</a></li><li><a href="#ser-accesible-es-diseñar-bien">Ser accesible es diseñar bien</a></li><li><a href="#cuánta-fidelidad">Cuánta fidelidad</a></li><li><a href="#presentar-un-mockup-sin-naufragar">Presentar un mockup sin naufragar</a></li><li><a href="#de-las-pantallas-a-la-guía-de-estilo">De las pantallas a la guía de estilo</a></li></ol></details>
+<figure class="apertura"><img alt="Una brocha pinta media pantalla que antes era solo un plano" height="620" src="img/cap08.png" width="1600"/></figure>
+<p>La primera vez que el gerente de El Estero vio el wireframe preguntó si la aplicación iba a ser gris. No era una pregunta tonta. Para quien no trabaja en esto, un dibujo gris parece un producto gris.</p>
+<p>El mockup responde a esa pregunta. Muestra cómo se verá el producto: colores, letras, iconos, espacios, fotografías. Sigue siendo una imagen quieta, y ahí está su límite.</p>
+<h2 id="tres-palabras-que-se-confunden">Tres palabras que se confunden</h2>
+<p>Buena parte de los malentendidos de un proyecto nace de llamar igual a cosas distintas. Las guías de UXPin insisten en separarlas, y la distinción cabe en una tabla:</p>
+<div class="tabla"><table>
+<thead>
+<tr class="header">
+<th scope="col"></th>
+<th scope="col">Wireframe</th>
+<th scope="col">Mockup</th>
+<th scope="col">Prototipo</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Responde a</td>
+<td>¿Qué va dónde?</td>
+<td>¿Cómo se ve?</td>
+<td>¿Cómo se usa?</td>
+</tr>
+<tr class="even">
+<td>Aspecto</td>
+<td>Esquemático</td>
+<td>Cercano al final</td>
+<td>Cualquiera</td>
+</tr>
+<tr class="odd">
+<td>¿Responde al tocarlo?</td>
+<td>No</td>
+<td>No</td>
+<td>Sí</td>
+</tr>
+<tr class="even">
+<td>Sirve para acordar</td>
+<td>Estructura y prioridad</td>
+<td>Estilo y tono</td>
+<td>Flujo y comportamiento</td>
+</tr>
+<tr class="odd">
+<td>Riesgo si se usa mal</td>
+<td>Que parezca pobre</td>
+<td>Que parezca terminado</td>
+<td>Que parezca real</td>
+</tr>
+</tbody>
+</table></div>
+<p>La última fila es la más práctica. Antes de enseñar cualquiera de los tres, di qué es y qué clase de opinión necesitas.</p>
+<figure><div class="imagen"><img alt="La misma pantalla de pedido en grises y con diseño visual" height="1340" loading="lazy" src="img/grises-y-diseno.png" width="1600"/></div><figcaption>La misma pantalla de Rosa con dos pieles. Cambian la jerarquía, el color y el tono; el contenido y el orden son idénticos.</figcaption></figure>
+
+<h2 id="para-qué-sirve-el-diseño-visual">Para qué sirve el diseño visual</h2>
+<p>El aspecto cumple un trabajo. Dirige la mirada, distingue lo que se puede tocar, agrupa lo que va junto y transmite confianza. Cinco recursos hacen casi todo:</p>
+<p><strong>Jerarquía.</strong> En cada pantalla hay una cosa más importante que las demás. Si al entrecerrar los ojos no se distingue cuál es, no hay jerarquía. En la pantalla de Rosa es la lista del pedido, seguida del botón de confirmar.</p>
+<p><strong>Contraste.</strong> Lo distinto llama la atención. Si todo está resaltado, nada lo está. Reserva el color más fuerte para la acción principal.</p>
+<p><strong>Color.</strong> Asigna un significado a cada uno y respétalo. Si el rojo es error, no puede ser también la marca de una oferta. Y no confíes un mensaje solo al color: hay personas que no lo distinguen y pantallas a pleno sol donde nadie lo distingue.</p>
+<p><strong>Tipografía.</strong> Una familia y tres o cuatro tamaños son suficientes para un sistema de trabajo. La legibilidad manda sobre la personalidad.</p>
+<p><strong>Espacio.</strong> El aire separa y agrupa mejor que las líneas. Dos elementos cercanos se leen como parientes.</p>
+<p>Hay un sexto recurso que suele quedar fuera de las listas: <strong>el tono de los textos</strong>. «Pedido guardado. Lo enviaremos cuando vuelva la señal» tranquiliza. «Operación encolada» no.</p>
+<h2 id="la-mirada-recorre-no-lee">La mirada recorre, no lee</h2>
+<p>Los estudios de seguimiento ocular que citan las guías describen dos recorridos frecuentes: en forma de F cuando hay mucho texto y en forma de Z cuando hay poco. Conviene tomarlos como una tendencia de quien está hojeando, y no como una plantilla. La consecuencia útil es otra: las primeras palabras de cada línea pesan más. Escribe «Falta la cantidad» y no «Se ha detectado que en el registro falta la cantidad».</p>
+<h2 id="ser-accesible-es-diseñar-bien">Ser accesible es diseñar bien</h2>
+<p>Los materiales de base de este libro apenas mencionan la accesibilidad. Es su omisión más importante.</p>
+<p>Las Pautas de Accesibilidad para el Contenido Web, conocidas como WCAG, van por la versión 2.2, publicada por el W3C en <a href="https://w3.org/WAI/standards-guidelines/wcag/new-in-22/">octubre de 2023</a> y convertida en <a href="https://www.w3.org/WAI/news/2025-10-21/wcag22-iso">norma ISO en 2025</a>. No hay que memorizarlas para empezar. Estas comprobaciones cubren mucho terreno:</p>
+<ul>
+<li>El texto normal tiene un contraste mínimo de 4,5 a 1 con su fondo; el texto grande, de 3 a 1.</li>
+<li>Las zonas que se tocan miden al menos 24 por 24 píxeles CSS o tienen separación suficiente. Para usar con el pulgar y en movimiento, conviene ir bastante más allá.</li>
+<li>Todo se puede hacer con el teclado, y se ve en qué elemento está uno.</li>
+<li>Cada campo tiene una etiqueta visible. El texto gris dentro del campo no la sustituye, porque desaparece al escribir.</li>
+<li>Los errores se explican con palabras, además del color.</li>
+<li>Las imágenes que informan tienen un texto alternativo.</li>
+</ul>
+<p>Esto beneficia a mucha más gente que a quien tiene una discapacidad permanente. Rosa, a mediodía, con el sol sobre la pantalla y una sola mano, tiene una limitación temporal muy parecida a varias permanentes.</p>
+<h2 id="cuánta-fidelidad">Cuánta fidelidad</h2>
+<p>Hay dos escuelas. Una lleva el mockup hasta el último píxel, porque así se decide todo con calma y quien programa recibe una referencia exacta. La otra se queda a medio camino, porque de todos modos habrá que reconstruirlo en código y algunas decisiones se toman mejor allí.</p>
+<p>Una regla intermedia funciona bien en sistemas de trabajo: lleva al detalle <strong>una</strong> pantalla representativa y usa piezas repetidas para el resto. El detalle completo de treinta pantallas es un lujo que se vuelve obsoleto la semana siguiente.</p>
+<p>Sobre las herramientas pasa lo mismo que con los wireframes. Un editor gráfico da control fino; una herramienta de diseño de interfaces permite reutilizar componentes y colaborar; el código muestra desde el primer día lo que es posible. Elige según quién tenga que trabajar después con el archivo.</p>
+<h2 id="presentar-un-mockup-sin-naufragar">Presentar un mockup sin naufragar</h2>
+<p>Una imagen bonita atrae opiniones sobre la imagen. «¿Y si el azul fuera más azul?» Para recibir comentarios útiles hay que preparar el terreno:</p>
+<ol type="1">
+<li>Empieza por el problema y el escenario. Todavía no enseñes la pantalla.</li>
+<li>Muestra el recorrido en orden, como si fueras Rosa.</li>
+<li>Di qué está decidido, qué está abierto y sobre qué quieres opinión.</li>
+<li>Pregunta «¿esto le ayuda a Rosa a no equivocarse?» y evita «¿les gusta?».</li>
+<li>Cuando alguien proponga una solución, busca el problema que hay detrás: «¿qué te preocupa que pase?».</li>
+</ol>
+<p>Las guías advierten contra el diseño por comité, y con razón: una pantalla que contenta a ocho gerencias termina teniendo diecisiete campos. Escuchar a todos es compatible con que decida una sola persona. Conviene que se sepa quién es antes de la reunión.</p>
+<h2 id="de-las-pantallas-a-la-guía-de-estilo">De las pantallas a la guía de estilo</h2>
+<p>Cada vez que decides un color, un margen o la forma de un botón, esa decisión puede quedar anotada. Con capturas del mockup y notas breves se arma una primera guía de estilo casi sin trabajo adicional. UXPin propone justamente eso: recortar el mockup para fabricarla.</p>
+<p>Empieza con lo que más se repite: colores con su significado, tamaños de texto, botones y sus estados, campos con sus errores, mensajes. Cuando esas piezas existan también en código, con el mismo nombre, tendrás el inicio de un sistema de diseño. El beneficio más visible es la consistencia, y hay otro que se nota cada semana: el equipo deja de discutir lo ya decidido.</p>
+<p>Consistente no quiere decir idéntico. La lista de Rosa y la de Carla usan los mismos colores y palabras. La de Rosa tiene filas altas para el pulgar; la de Carla, filas compactas para ver cuarenta pedidos de un vistazo.</p>
+<h3 id="para-llevar-a-la-práctica">Para llevar a la práctica</h3>
+<ol type="1">
+<li>Entrecierra los ojos frente a tu pantalla principal. Anota qué se ve primero, segundo y tercero, y compáralo con lo que debería verse.</li>
+<li>Mide el contraste de tus textos grises con un verificador en línea. Los grises claros son el incumplimiento más frecuente y el más fácil de corregir.</li>
+<li>Usa tu aplicación en la calle, al sol, con una mano.</li>
+<li>Reescribe cinco mensajes del sistema como se los dirías a alguien en persona.</li>
+</ol>
+<nav class="paso" aria-label="Capítulo anterior y siguiente"><a class="ant" href="07-pensar-con-el-lapiz.html"><small>Anterior</small>Capítulo 7. Pensar con el lápiz</a><a class="sig" href="09-hacerlo-tangible.html"><small>Siguiente</small>Capítulo 9. Hacerlo tangible</a></nav></article></main>
+<footer class="pie oscuro">
+<p>© 2026 Manuel Vega Ulloa. Libro, ilustraciones y laboratorios bajo licencia <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es">CC BY-NC-SA 4.0</a>: puedes copiarlos y adaptarlos si citas al autor, no los vendes y compartes con la misma licencia. <a href="../libro/18-fuentes-y-creditos.html">Fuentes y créditos</a>.</p>
+<p>Distribuidora El Estero, sus personajes y sus cifras son inventados. <a href="https://mangrovex.github.io/">Más proyectos de mangrovex</a>.</p>
+</footer>
+</body>
+</html>

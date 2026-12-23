@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Capítulo 3. El problema antes que la pantalla | Que funcione de verdad</title>
+<meta name="description" content="Cómo escribir una hipótesis antes de aceptar una solución.">
+<meta name="author" content="Manuel Vega Ulloa">
+<meta name="theme-color" content="#0e2240">
+<link rel="canonical" href="https://mangrovex.github.io/que-funcione-de-verdad/libro/03-el-problema-antes-que-la-pantalla.html">
+<link rel="icon" href="../icono.svg" type="image/svg+xml">
+<link rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_EC">
+<meta property="og:title" content="Capítulo 3. El problema antes que la pantalla | Que funcione de verdad">
+<meta property="og:description" content="Cómo escribir una hipótesis antes de aceptar una solución.">
+<meta property="og:url" content="https://mangrovex.github.io/que-funcione-de-verdad/libro/03-el-problema-antes-que-la-pantalla.html">
+<meta property="og:image" content="https://mangrovex.github.io/que-funcione-de-verdad/compartir.png">
+<meta property="og:image:alt" content="Portada del libro Que funcione de verdad">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../fuentes/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../estilo.css">
+<script src="../sitio.js" defer></script>
+</head>
+<body data-cap="03">
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<header class="barra oscuro">
+<a class="marca" href="../">Que funcione de verdad</a>
+<a href="../#capitulos">Capítulos</a>
+<a href="../#laboratorios">Laboratorios</a>
+<a class="opc" href="../que-funcione-de-verdad.pdf">PDF</a>
+<a class="opc" href="https://github.com/mangrovex/que-funcione-de-verdad">GitHub</a>
+</header>
+<main class="lectura" id="contenido"><nav class="indice" aria-label="En esta página"><p>En esta página</p><ol><li><a href="#cliente-problema-solución">Cliente, problema, solución</a></li><li><a href="#el-costo-de-decir-todos">El costo de decir «todos»</a></li><li><a href="#problemas-bien-contados">Problemas bien contados</a></li><li><a href="#el-lienzo-negocio-y-diseño-en-la-misma-hoja">El lienzo: negocio y diseño en la misma hoja</a></li><li><a href="#expectativas-además-de-metas">Expectativas además de metas</a></li><li><a href="#laboratorio-1-interroga-tu-hipótesis">Laboratorio 1. Interroga tu hipótesis</a></li></ol></nav><article class="capitulo"><h1 id="capítulo-3-el-problema-antes-que-la-pantalla"><span>Capítulo 3</span>El problema antes que la pantalla</h1><details class="indice"><summary>En esta página</summary><ol><li><a href="#cliente-problema-solución">Cliente, problema, solución</a></li><li><a href="#el-costo-de-decir-todos">El costo de decir «todos»</a></li><li><a href="#problemas-bien-contados">Problemas bien contados</a></li><li><a href="#el-lienzo-negocio-y-diseño-en-la-misma-hoja">El lienzo: negocio y diseño en la misma hoja</a></li><li><a href="#expectativas-además-de-metas">Expectativas además de metas</a></li><li><a href="#laboratorio-1-interroga-tu-hipótesis">Laboratorio 1. Interroga tu hipótesis</a></li></ol></details>
+<figure class="apertura"><img alt="Una lupa sobre la fuga de una tubería" height="620" src="img/cap03.png" width="1600"/></figure>
+<p>Un proyecto de software suele nacer con la solución puesta. «Necesitamos una app de pedidos.» «Queremos un tablero.» «Hay que ponerle inteligencia artificial.» La frase llega con presupuesto y fecha, y desde ese momento todo el equipo trabaja en el <em>cómo</em>.</p>
+<p>Este capítulo propone detenerse un momento en una frase distinta.</p>
+<h2 id="cliente-problema-solución">Cliente, problema, solución</h2>
+<p>Treder recomienda describir cualquier producto con una hipótesis de tres partes: para <strong>quién</strong> es, qué <strong>problema</strong> tiene y qué <strong>solución</strong> se le ofrece. Cabe en una oración:</p>
+<blockquote>
+<p>Para [personas concretas] que [problema observado], [producto] ofrece [solución], de modo que [cambio esperado].</p>
+</blockquote>
+<p>La última parte, el cambio esperado, es un agregado de este libro. Obliga a decir desde el inicio qué se vería distinto si la hipótesis fuera cierta, y prepara el terreno para medir.</p>
+<p>La palabra que más pesa aquí es <em>hipótesis</em>. Antes de que alguien use el producto, cada una de las tres partes es una apuesta. Puedes haber elegido mal a las personas, entendido mal el problema o acertado en ambos y fallado en la solución. Separarlas permite saber cuál corregir sin tirar todo.</p>
+<p>Veamos la frase que el proyecto de El Estero tenía sin haberla escrito nunca:</p>
+<blockquote>
+<p>Para la empresa, que paga por digitar dos veces cada pedido, el módulo móvil ofrece un formulario que alimenta directamente el sistema.</p>
+</blockquote>
+<p>El «quién» es la empresa. Rosa no aparece. Ahora una versión que la incluye, todavía sin comprobar:</p>
+<blockquote>
+<p>Para los vendedores de ruta, que toman pedidos de pie y apurados mientras el cliente les dicta, la nueva aplicación ofrece armar el pedido en menos tiempo del que toma escribirlo en WhatsApp, de modo que dejen de usar WhatsApp por decisión propia.</p>
+</blockquote>
+<p>Fíjate en lo que cambió. Hay un rival con nombre (WhatsApp), una vara (menos tiempo) y una prueba de éxito que no depende de una circular interna (por decisión propia).</p>
+<h2 id="el-costo-de-decir-todos">El costo de decir «todos»</h2>
+<p>En el prólogo del libro de Treder, Indi Young cuenta que pregunta a los emprendedores para quién es su idea y que durante años la respuesta habitual fue «para todo el mundo». Entre las empresas pasa algo parecido: el sistema es «para los usuarios».</p>
+<p>«Usuarios» esconde a personas con intereses distintos. En un pedido de El Estero participan al menos cinco:</p>
+<ul>
+<li>Rosa, que lo toma en la calle.</li>
+<li>Don Julio, dueño de la ferretería, que lo dicta.</li>
+<li>Carla, asistente de ventas, que lo digita y corrige.</li>
+<li>Quien aprueba el crédito.</li>
+<li>Quien arma la caja en la bodega.</li>
+</ul>
+<p>Diseñar para los cinco a la vez produce diecisiete campos. Hay que elegir quién está en el centro de cada pantalla y atender a los demás sin cargarle el costo a esa persona. Elegir no es abandonar: Carla tendrá su propia pantalla, pensada para revisar cuarenta pedidos seguidos, algo que Rosa no hace nunca.</p>
+<h2 id="problemas-bien-contados">Problemas bien contados</h2>
+<p>Un problema bien formulado describe una situación, no la ausencia de tu solución. «No tienen una app» no es un problema. Tampoco «falta automatizar». Una prueba rápida: si al leer la frase solo se te ocurre una solución posible, probablemente escribiste la solución disfrazada.</p>
+<div class="tabla"><table>
+<thead>
+<tr class="header">
+<th scope="col">Solución disfrazada</th>
+<th scope="col">Problema</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>No hay un tablero de ventas</td>
+<td>El jefe se entera el lunes de lo que falló el miércoles</td>
+</tr>
+<tr class="even">
+<td>Falta un botón para duplicar</td>
+<td>Cada semana se vuelve a escribir casi el mismo pedido</td>
+</tr>
+<tr class="odd">
+<td>El sistema no envía alertas</td>
+<td>Nadie sabe que un pedido quedó detenido hasta que el cliente llama</td>
+</tr>
+</tbody>
+</table></div>
+<p>Los problemas de la derecha admiten varias respuestas, y algunas no requieren software.</p>
+<h2 id="el-lienzo-negocio-y-diseño-en-la-misma-hoja">El lienzo: negocio y diseño en la misma hoja</h2>
+<p>Un producto que nadie paga deja de existir, por agradable que sea. Treder defiende que la experiencia no puede diseñarse de espaldas al modelo de negocio, y sugiere trabajar con dos herramientas conocidas: el lienzo de modelo de negocio de Alex Osterwalder y el Lean Canvas, la adaptación de Ash Maurya para productos en etapa temprana.</p>
+<p>Ambas ponen en una hoja lo que suele vivir en documentos separados: a quién se atiende, con qué propuesta, por qué canales, con qué costos y con qué ingresos. Para un sistema interno, donde nadie «compra», basta una versión reducida de seis preguntas:</p>
+<ol type="1">
+<li>¿Quién lo usa y quién lo paga?</li>
+<li>¿Qué problema tiene cada uno?</li>
+<li>¿Con qué lo resuelven hoy? (Ese es tu competidor, aunque sea un cuaderno.)</li>
+<li>¿Qué ofrecemos que sea claramente mejor?</li>
+<li>¿Qué número debería moverse si acertamos?</li>
+<li>¿Qué nos costaría descubrir que nos equivocamos?</li>
+</ol>
+<p>La tercera pregunta merece tiempo. El competidor de casi todo sistema empresarial es una combinación de hoja de cálculo, mensajería y memoria. Son rivales temibles: gratis, flexibles y conocidos. Si tu producto exige más esfuerzo que ellos, perderá, aunque tenga mejores reportes.</p>
+<p>El lienzo se llena en equipo, con lápiz y con la expectativa de tacharlo. Si después de un mes sigue intacto, lo más probable es que nadie lo haya puesto a prueba.</p>
+<h2 id="expectativas-además-de-metas">Expectativas además de metas</h2>
+<p>La guía de wireframing de UXPin recomienda acordar, junto con los objetivos, cómo va a ser el proceso: qué pasos habrá, quién participa en cada uno, cuándo y con qué nivel de detalle. Parece administrativo y evita muchos conflictos. Buena parte de las peleas de un proyecto surgen porque alguien esperaba ver una pantalla terminada y recibió un boceto, o porque una gerencia creyó que aún podía opinar cuando el equipo ya estaba programando.</p>
+<p>Antes de diseñar, deja por escrito tres cosas: qué decisión se tomará en cada revisión, quién la toma y qué cosas ya no se discutirán después.</p>
+<h3 id="para-llevar-a-la-práctica">Para llevar a la práctica</h3>
+<ol type="1">
+<li>Escribe la hipótesis de tu proyecto en una oración, con el cambio esperado al final. Pide a dos compañeros que la escriban sin ver la tuya. Compara: las diferencias son malentendidos que todavía salen gratis.</li>
+<li>Subraya en tu documento de requisitos cada frase que describa una solución. Al lado, escribe el problema que intenta resolver. Si no lo encuentras, pregunta a quien la pidió.</li>
+<li>Anota con qué resuelven hoy el problema tus usuarios y qué tiene esa forma de bueno. Tu diseño debe conservarlo.</li>
+</ol>
+<section class="lab"><h2 id="laboratorio-1-interroga-tu-hipótesis">Laboratorio 1. Interroga tu hipótesis</h2>
+<p><strong>ChatGPT · 20 minutos · Necesitas:</strong> la hipótesis que escribiste en el primer ejercicio.</p>
+<ol type="1">
+<li>Antes de abrir el asistente, anota tres razones por las que tu hipótesis podría ser falsa.</li>
+<li>Envía esta petición:</li>
+</ol>
+<div class="peticion"><blockquote>
+<p>Esta es la hipótesis de mi producto: [hipótesis]. Actúa como un colega escéptico. Enumera los supuestos que tendrían que ser ciertos para que funcione y ordénalos por el daño que haría cada uno si fuera falso. Para los tres primeros, propón la forma más barata de comprobarlo con personas reales en menos de una semana. No me digas si la idea te parece buena.</p>
+</blockquote><button type="button">Copiar petición</button></div>
+<ol start="3" type="1">
+<li>Compara su lista con la tuya. Marca lo que él no podía saber y lo que tú no habías visto.</li>
+<li>Elige <strong>un</strong> supuesto y ponle fecha a la comprobación.</li>
+</ol>
+<p><strong>Lo lograste si</strong> cada comprobación habla de observar o preguntar a alguien, y ninguna consiste en volver a consultar al asistente.</p>
+</section><nav class="paso" aria-label="Capítulo anterior y siguiente"><a class="ant" href="02-el-mapa-completo.html"><small>Anterior</small>Capítulo 2. El mapa completo</a><a class="sig" href="04-salir-a-conversar.html"><small>Siguiente</small>Capítulo 4. Salir a conversar</a></nav></article></main>
+<footer class="pie oscuro">
+<p>© 2026 Manuel Vega Ulloa. Libro, ilustraciones y laboratorios bajo licencia <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es">CC BY-NC-SA 4.0</a>: puedes copiarlos y adaptarlos si citas al autor, no los vendes y compartes con la misma licencia. <a href="../libro/18-fuentes-y-creditos.html">Fuentes y créditos</a>.</p>
+<p>Distribuidora El Estero, sus personajes y sus cifras son inventados. <a href="https://mangrovex.github.io/">Más proyectos de mangrovex</a>.</p>
+</footer>
+</body>
+</html>

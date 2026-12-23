@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Capítulo 5. Darle rostro a los datos | Que funcione de verdad</title>
+<meta name="description" content="Personas, escenarios y mapas para llevar a Rosa a la reunión.">
+<meta name="author" content="Manuel Vega Ulloa">
+<meta name="theme-color" content="#0e2240">
+<link rel="canonical" href="https://mangrovex.github.io/que-funcione-de-verdad/libro/05-darle-rostro-a-los-datos.html">
+<link rel="icon" href="../icono.svg" type="image/svg+xml">
+<link rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_EC">
+<meta property="og:title" content="Capítulo 5. Darle rostro a los datos | Que funcione de verdad">
+<meta property="og:description" content="Personas, escenarios y mapas para llevar a Rosa a la reunión.">
+<meta property="og:url" content="https://mangrovex.github.io/que-funcione-de-verdad/libro/05-darle-rostro-a-los-datos.html">
+<meta property="og:image" content="https://mangrovex.github.io/que-funcione-de-verdad/compartir.png">
+<meta property="og:image:alt" content="Portada del libro Que funcione de verdad">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../fuentes/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../estilo.css">
+<script src="../sitio.js" defer></script>
+</head>
+<body data-cap="05">
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<header class="barra oscuro">
+<a class="marca" href="../">Que funcione de verdad</a>
+<a href="../#capitulos">Capítulos</a>
+<a href="../#laboratorios">Laboratorios</a>
+<a class="opc" href="../que-funcione-de-verdad.pdf">PDF</a>
+<a class="opc" href="https://github.com/mangrovex/que-funcione-de-verdad">GitHub</a>
+</header>
+<main class="lectura" id="contenido"><nav class="indice" aria-label="En esta página"><p>En esta página</p><ol><li><a href="#personas">Personas</a></li><li><a href="#historias-de-usuario-e-historias-de-trabajo">Historias de usuario e historias de trabajo</a></li><li><a href="#escenarios">Escenarios</a></li><li><a href="#el-mapa-de-experiencia">El mapa de experiencia</a></li><li><a href="#que-no-terminen-en-un-cajón">Que no terminen en un cajón</a></li><li><a href="#laboratorio-3-de-las-notas-a-los-problemas">Laboratorio 3. De las notas a los problemas</a></li></ol></nav><article class="capitulo"><h1 id="capítulo-5-darle-rostro-a-los-datos"><span>Capítulo 5</span>Darle rostro a los datos</h1><details class="indice"><summary>En esta página</summary><ol><li><a href="#personas">Personas</a></li><li><a href="#historias-de-usuario-e-historias-de-trabajo">Historias de usuario e historias de trabajo</a></li><li><a href="#escenarios">Escenarios</a></li><li><a href="#el-mapa-de-experiencia">El mapa de experiencia</a></li><li><a href="#que-no-terminen-en-un-cajón">Que no terminen en un cajón</a></li><li><a href="#laboratorio-3-de-las-notas-a-los-problemas">Laboratorio 3. De las notas a los problemas</a></li></ol></details>
+<figure class="apertura"><img alt="Una cuadrícula de puntos forma la silueta de una persona" height="620" src="img/cap05.png" width="1600"/></figure>
+<p>Daniela volvió con una libreta llena. Dos días después, en la reunión de diseño, alguien preguntó si el buscador debía permitir filtros avanzados. Hubo opiniones a favor y en contra. Entonces ella preguntó: «¿Rosa los usaría con una sola mano?». La discusión terminó en un minuto.</p>
+<p>Ese es el servicio que prestan las herramientas de este capítulo: llevan a la reunión a quien no puede estar.</p>
+<h2 id="personas">Personas</h2>
+<p>Una <em>persona</em>, en este oficio, es un personaje construido a partir de la investigación. Resume a un grupo que se comporta de manera parecida y permite razonar con un caso concreto en lugar de con «el usuario». La guía de prototipado de UXPin la compara con tener a alguien más en la sala cuando se toman decisiones.</p>
+<p>Una buena persona contiene lo que ayuda a decidir, y poco más:</p>
+<div class="tabla"><table>
+<thead>
+<tr class="header">
+<th scope="col">Elemento</th>
+<th scope="col">Rosa, vendedora de ruta</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Qué intenta</td>
+<td>Cerrar entre ocho y doce visitas antes de las cuatro</td>
+</tr>
+<tr class="even">
+<td>En qué condiciones</td>
+<td>De pie, una mano libre, señal intermitente, clientes apurados</td>
+</tr>
+<tr class="odd">
+<td>Qué sabe</td>
+<td>Conoce de memoria a sus clientes y los apodos de cada producto</td>
+</tr>
+<tr class="even">
+<td>Qué le preocupa</td>
+<td>Que llegue algo equivocado y perder la confianza del cliente</td>
+</tr>
+<tr class="odd">
+<td>Qué usa hoy</td>
+<td>WhatsApp y una libreta para «lo de siempre»</td>
+</tr>
+<tr class="even">
+<td>Qué la haría cambiar</td>
+<td>Terminar antes de lo que tarda en escribirlo</td>
+</tr>
+</tbody>
+</table></div>
+<p>Observa lo que falta: edad, estado civil, pasatiempos, foto de archivo. Hay guías que aconsejan llenar la ficha de detalles biográficos para que el personaje cobre vida. Los detalles son útiles cuando explican una conducta. Cuando solo decoran, invitan a diseñar con estereotipos.</p>
+<p>La otra tentación es inventarlas en una sala de reuniones. Una persona imaginada por el equipo dirá siempre lo que el equipo ya pensaba. Si todavía no has investigado y necesitas empezar, escríbela, llámala <em>supuesta</em> y anota qué tendrías que averiguar para confiar en ella.</p>
+<p>Tres suelen bastar. Con ocho, nadie las recuerda.</p>
+<h2 id="historias-de-usuario-e-historias-de-trabajo">Historias de usuario e historias de trabajo</h2>
+<p>La historia de usuario es bien conocida en los equipos ágiles:</p>
+<blockquote>
+<p>Como [rol], quiero [acción], para [beneficio].</p>
+</blockquote>
+<p>Funciona cuando el rol y el beneficio aportan algo. En muchos proyectos se degrada hasta quedar en un trámite: «Como usuario, quiero un botón de guardar, para guardar».</p>
+<p>La historia de trabajo, difundida por la empresa Intercom, cambia el punto de partida. En lugar del rol pone la situación:</p>
+<blockquote>
+<p>Cuando [situación], quiero [motivación], para [resultado].</p>
+</blockquote>
+<p>Compara:</p>
+<blockquote>
+<p>Como vendedora, quiero buscar productos, para agregarlos al pedido.</p>
+<p>Cuando el cliente me dicta «la pega azul» y no hay señal, quiero encontrarla con la palabra que él usó, para no hacerlo esperar ni equivocarme.</p>
+</blockquote>
+<p>La primera se cumple con el buscador por código que ya había fracasado. La segunda lo descarta. Trae dentro sus condiciones de prueba: apodo, sin conexión, rápido, sin error.</p>
+<p>No hace falta casarse con un formato. Hace falta que la situación esté escrita en alguna parte.</p>
+<h2 id="escenarios">Escenarios</h2>
+<p>Un escenario es una historia corta con principio, dificultad y final. Sirve para diseñar flujos completos y, más adelante, para dar contexto en las pruebas.</p>
+<blockquote>
+<p>Son las once y veinte. Rosa llega a la cuarta ferretería del día. Don Julio está cortando tubo para un cliente. Sin dejar de trabajar, le pide lo de siempre, le quita la pega azul y agrega dos cajas de codos de media pulgada. Rosa está junto a la percha del fondo, donde no hay señal. Tiene que confirmarle el total antes de que entre otro cliente.</p>
+</blockquote>
+<p>Un párrafo así contiene más requisitos útiles que muchas matrices. También deja ver los que nadie había pedido: calcular el total sin conexión.</p>
+<h2 id="el-mapa-de-experiencia">El mapa de experiencia</h2>
+<p>La persona responde <em>quién</em> y la historia responde <em>en qué situación</em>. El mapa de experiencia muestra el recorrido entero, incluidos los tramos en los que tu producto no aparece.</p>
+<figure><div aria-label="El ánimo de Rosa cae cuando busca los productos" class="diagrama" role="group" tabindex="0"><img alt="El ánimo de Rosa cae cuando busca los productos" height="756" loading="lazy" src="img/mapa-experiencia.png" width="1344"/></div><figcaption>Mapa de experiencia de un pedido en ruta: etapas, ánimo, hechos y oportunidades (caso ficticio)</figcaption></figure>
+
+<p>De izquierda a derecha avanza el tiempo; la curva resume cómo se siente Rosa en cada etapa, según lo observado. El punto más bajo está en la búsqueda, y ahí conviene poner el primer esfuerzo de diseño. La última etapa también enseña algo: cuando un pedido falla, Rosa llama a la bodega, una actividad que ningún documento del proyecto mencionaba.</p>
+<p>Para construir un mapa que sirva, la guía de prototipado de UXPin, apoyada en el trabajo de Adaptive Path, sugiere tres movimientos: reunir evidencia de varias fuentes, trazar el recorrido desde el punto de vista de una persona concreta y contar una historia con jerarquía, donde lo importante se vea primero. Dos advertencias:</p>
+<ul>
+<li><strong>Mapea lo que ocurre hoy</strong> antes de dibujar lo que quisieras que ocurriera. Mezclar ambos en una hoja confunde a todos.</li>
+<li><strong>No inventes la curva.</strong> Si no sabes cómo se siente alguien en una etapa, deja un signo de interrogación. Es una pregunta para la próxima visita.</li>
+</ul>
+<h2 id="que-no-terminen-en-un-cajón">Que no terminen en un cajón</h2>
+<p>Estos materiales mueren con facilidad. Se presentan, se aplauden y se archivan. Sobreviven cuando se usan para decidir. Algunas costumbres ayudan:</p>
+<ul>
+<li>Empezar cada revisión de diseño leyendo un escenario en voz alta.</li>
+<li>Escribir en cada tarea a qué situación responde.</li>
+<li>Actualizar la ficha cuando la realidad la contradiga, y contar en la siguiente reunión qué cambió.</li>
+<li>Imprimir el mapa y pegarlo donde el equipo toma café.</li>
+</ul>
+<h3 id="para-llevar-a-la-práctica">Para llevar a la práctica</h3>
+<ol type="1">
+<li>Escribe la ficha de una persona con las seis filas de la tabla. Marca con un asterisco cada dato que supones. Esos asteriscos son tu plan de investigación.</li>
+<li>Toma cinco historias de usuario de tu proyecto y reescríbelas con «Cuando…». Descarta las que no logres situar.</li>
+<li>Dibuja el recorrido completo de una tarea, con lo que pasa antes y después de abrir tu sistema. Busca el punto más bajo y compáralo con aquello en lo que el equipo está trabajando esta semana.</li>
+</ol>
+<section class="lab"><h2 id="laboratorio-3-de-las-notas-a-los-problemas">Laboratorio 3. De las notas a los problemas</h2>
+<p><strong>ChatGPT · 40 minutos · Archivo:</strong> <a href="../laboratorios/notas_visitas.md"><code>notas_visitas.md</code></a>, con las notas anónimas de cinco visitas</p>
+<ol type="1">
+<li>Agrupa las notas a mano. Escribe una frase por grupo.</li>
+<li>Adjunta el archivo y envía:</li>
+</ol>
+<div class="peticion"><blockquote>
+<p>Agrupa estas notas por problema. Para cada grupo escribe una frase, cita el número de las notas que la apoyan e indica cuántas personas distintas lo mencionan. Separa los hechos de tus interpretaciones. En una lista aparte pon lo que aparece una sola vez, lo que contradice al resto y lo que es una petición de función. No propongas soluciones ni calcules porcentajes.</p>
+</blockquote><button type="button">Copiar petición</button></div>
+<ol start="3" type="1">
+<li>Comprueba <strong>todas</strong> las citas contra el archivo.</li>
+<li>Busca tres notas y mira qué hizo con ellas: la 3.3, la 4.1 y la 5.1.</li>
+<li>Escribe con el resultado una historia de trabajo que empiece por «Cuando…».</li>
+</ol>
+<p><strong>Lo lograste si</strong> encontraste al vendedor cuyos clientes sí dictan por código. Un buen resumen lo borra con facilidad, y obliga a conservar esa forma de buscar.</p>
+</section><nav class="paso" aria-label="Capítulo anterior y siguiente"><a class="ant" href="04-salir-a-conversar.html"><small>Anterior</small>Capítulo 4. Salir a conversar</a><a class="sig" href="06-ordenar-la-casa.html"><small>Siguiente</small>Capítulo 6. Ordenar la casa</a></nav></article></main>
+<footer class="pie oscuro">
+<p>© 2026 Manuel Vega Ulloa. Libro, ilustraciones y laboratorios bajo licencia <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es">CC BY-NC-SA 4.0</a>: puedes copiarlos y adaptarlos si citas al autor, no los vendes y compartes con la misma licencia. <a href="../libro/18-fuentes-y-creditos.html">Fuentes y créditos</a>.</p>
+<p>Distribuidora El Estero, sus personajes y sus cifras son inventados. <a href="https://mangrovex.github.io/">Más proyectos de mangrovex</a>.</p>
+</footer>
+</body>
+</html>

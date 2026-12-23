@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Capítulo 9. Hacerlo tangible | Que funcione de verdad</title>
+<meta name="description" content="Prototipos de papel, de mentira y de código.">
+<meta name="author" content="Manuel Vega Ulloa">
+<meta name="theme-color" content="#0e2240">
+<link rel="canonical" href="https://mangrovex.github.io/que-funcione-de-verdad/libro/09-hacerlo-tangible.html">
+<link rel="icon" href="../icono.svg" type="image/svg+xml">
+<link rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_EC">
+<meta property="og:title" content="Capítulo 9. Hacerlo tangible | Que funcione de verdad">
+<meta property="og:description" content="Prototipos de papel, de mentira y de código.">
+<meta property="og:url" content="https://mangrovex.github.io/que-funcione-de-verdad/libro/09-hacerlo-tangible.html">
+<meta property="og:image" content="https://mangrovex.github.io/que-funcione-de-verdad/compartir.png">
+<meta property="og:image:alt" content="Portada del libro Que funcione de verdad">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../fuentes/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../estilo.css">
+<script src="../sitio.js" defer></script>
+</head>
+<body data-cap="09">
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<header class="barra oscuro">
+<a class="marca" href="../">Que funcione de verdad</a>
+<a href="../#capitulos">Capítulos</a>
+<a href="../#laboratorios">Laboratorios</a>
+<a class="opc" href="../que-funcione-de-verdad.pdf">PDF</a>
+<a class="opc" href="https://github.com/mangrovex/que-funcione-de-verdad">GitHub</a>
+</header>
+<main class="lectura" id="contenido"><nav class="indice" aria-label="En esta página"><p>En esta página</p><ol><li><a href="#por-qué-vale-la-pena">Por qué vale la pena</a></li><li><a href="#la-fidelidad-correcta">La fidelidad correcta</a></li><li><a href="#prototipos-de-papel">Prototipos de papel</a></li><li><a href="#el-mago-de-oz">El mago de Oz</a></li><li><a href="#presentaciones-código-y-herramientas">Presentaciones, código y herramientas</a></li><li><a href="#qué-prototipar-y-cuándo-parar">Qué prototipar y cuándo parar</a></li><li><a href="#movimiento-con-motivo">Movimiento con motivo</a></li><li><a href="#laboratorio-6-una-pantalla-que-funciona">Laboratorio 6. Una pantalla que funciona</a></li></ol></nav><article class="capitulo"><h1 id="capítulo-9-hacerlo-tangible"><span>Capítulo 9</span>Hacerlo tangible</h1><details class="indice"><summary>En esta página</summary><ol><li><a href="#por-qué-vale-la-pena">Por qué vale la pena</a></li><li><a href="#la-fidelidad-correcta">La fidelidad correcta</a></li><li><a href="#prototipos-de-papel">Prototipos de papel</a></li><li><a href="#el-mago-de-oz">El mago de Oz</a></li><li><a href="#presentaciones-código-y-herramientas">Presentaciones, código y herramientas</a></li><li><a href="#qué-prototipar-y-cuándo-parar">Qué prototipar y cuándo parar</a></li><li><a href="#movimiento-con-motivo">Movimiento con motivo</a></li><li><a href="#laboratorio-6-una-pantalla-que-funciona">Laboratorio 6. Una pantalla que funciona</a></li></ol></details>
+<figure class="apertura"><img alt="Alguien usa un teléfono mientras otra persona, tras una cortina, hace el trabajo" height="620" src="img/cap09.png" width="1600"/></figure>
+<p>Nadie compra un carro mirando el plano. Se sienta, ajusta el retrovisor, gira la llave. En un minuto sabe cosas que ningún folleto le habría dicho.</p>
+<p>Un prototipo hace eso con un producto que todavía no existe. Simula la interacción lo suficiente para que alguien pueda usarlo, equivocarse y dejarnos ver dónde.</p>
+<h2 id="por-qué-vale-la-pena">Por qué vale la pena</h2>
+<p>La guía de prototipado de UXPin reúne varias razones. Tres pesan más en la práctica.</p>
+<p><strong>Acaba con las interpretaciones.</strong> «El sistema permitirá repetir pedidos anteriores» puede significar seis cosas. Un prototipo significa una.</p>
+<p><strong>Falla barato.</strong> Descubrir que nadie ve el botón cuesta una tarde. Descubrirlo después de programar, probar y capacitar cuesta bastante más.</p>
+<p><strong>Cambia la conversación.</strong> Ante un documento, la gente opina sobre el documento. Ante algo que se puede tocar, cuenta su trabajo: «ah, pero cuando el cliente debe plata, eso no me dejaría».</p>
+<p>La guía menciona también cifras de un caso en el que prototipar mejoró las estimaciones y redujo las dudas y los errores posteriores. Son alentadoras y provienen de un solo caso, así que no las tomes como una promesa para tu proyecto.</p>
+<h2 id="la-fidelidad-correcta">La fidelidad correcta</h2>
+<p>Un prototipo puede parecerse mucho o poco al producto final, y puede funcionar mucho o poco. Son dos perillas independientes. Fred Beecher, citado en la guía, sostiene que no hay fidelidad alta ni baja, sino adecuada.</p>
+<figure><div aria-label="Sube solo la fidelidad que tu pregunta necesita" class="diagrama" role="group" tabindex="0"><img alt="Sube solo la fidelidad que tu pregunta necesita" height="862" loading="lazy" src="img/fidelidad.png" width="1344"/></div><figcaption>Cuatro formas de combinar aspecto y funcionamiento, elaboración propia sobre la idea de Fred Beecher</figcaption></figure>
+
+<p>Lee el cuadro por las preguntas, no por las técnicas. Si tu duda es si el flujo se entiende, el color no ayuda a resolverla y cuesta horas. Si tu duda es si se puede leer al sol, el papel no sirve de nada.</p>
+<p>Hay además un efecto psicológico que conviene aprovechar. Un prototipo tosco invita a criticar, porque se nota que está a medias. Uno muy pulido intimida: la gente señala detalles y calla los problemas de fondo por no arruinar tanto trabajo.</p>
+<h2 id="prototipos-de-papel">Prototipos de papel</h2>
+<p>Se dibuja cada pantalla en una hoja, los menús en tiras y los mensajes en notas adhesivas. Una persona hace de computadora: cuando el participante toca un botón con el dedo, ella cambia la hoja sin hablar. Otra persona observa y toma notas.</p>
+<p>Suena infantil y funciona muy bien durante los primeros minutos de vida de una idea. Para que salga bien:</p>
+<ul>
+<li>Prepara un escenario con datos creíbles.</li>
+<li>Ensaya antes. Una computadora humana que duda confunde al participante.</li>
+<li>No expliques. Si pregunta qué hace un botón, devuélvele la pregunta: «¿qué esperarías?».</li>
+</ul>
+<p>Tiene límites. No todos los diseñadores lo aprecian; la guía recoge la opinión de Jake Knapp, que lo considera una pérdida de tiempo. Su crítica tiene fondo: ante el papel, la persona imagina el producto y opina sobre lo que imaginó. Úsalo para comprobar si una idea se entiende. No esperes de él reacciones espontáneas ni datos sobre velocidad.</p>
+<h2 id="el-mago-de-oz">El mago de Oz</h2>
+<p>En esta técnica el participante cree usar un sistema que funciona, y detrás de la cortina hay una persona haciendo el trabajo. Sirve para probar lo costoso antes de construirlo.</p>
+<p>La guía cuenta que los comienzos de Groupon fueron parecidos: un sitio sencillo por delante y cupones enviados a mano por detrás. La idea se comprobó antes de automatizarla.</p>
+<p>El Estero la usó con la búsqueda por apodos. Durante dos días, tres vendedores escribieron los pedidos tal como se los dictaban, y Carla, desde la oficina, devolvía la lista con los productos correctos, como si fuera el sistema. Salieron dos aprendizajes. Con unos 150 apodos se cubría la gran mayoría de los pedidos. Y a veces el mismo apodo significaba dos cosas según el barrio.</p>
+<p>Una precaución ética: si hay personas leyendo lo que el participante cree que lee una máquina, díselo al terminar y no uses la técnica con información delicada.</p>
+<h2 id="presentaciones-código-y-herramientas">Presentaciones, código y herramientas</h2>
+<p>Para un prototipo digital hay tres caminos:</p>
+<div class="tabla"><table>
+<thead>
+<tr class="header">
+<th scope="col">Camino</th>
+<th scope="col">Conviene cuando</th>
+<th scope="col">Cuidado con</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Programa de presentaciones</td>
+<td>Hay que mostrar un recorrido mañana y nadie conoce otra cosa</td>
+<td>Los flujos con muchas ramas se vuelven un laberinto</td>
+</tr>
+<tr class="even">
+<td>Herramienta de prototipado</td>
+<td>Hay que probar con usuarios e iterar varias veces</td>
+<td>Terminar aprendiendo la herramienta en lugar del problema</td>
+</tr>
+<tr class="odd">
+<td>Código</td>
+<td>La duda es técnica: velocidad, conexión, cámara, volumen de datos</td>
+<td>Encariñarse y convertir el borrador en producto</td>
+</tr>
+</tbody>
+</table></div>
+<p>El último riesgo es el más serio. Un prototipo en código se parece tanto a un sistema que alguien preguntará: «si ya funciona, ¿por qué no lo lanzamos?». Decide desde el principio si es desechable y dilo en voz alta. Si es desechable, tíralo. Si no lo es, constrúyelo desde el primer día con la calidad de lo definitivo.</p>
+<p>El camino del código ya no está reservado a quien programa. Agentes como Codex construyen un prototipo que funciona a partir de una descripción y de un boceto. Eso vuelve aún más tentador confundir el borrador con el producto. El capítulo 14 trae un encargo de ejemplo.</p>
+<h2 id="qué-prototipar-y-cuándo-parar">Qué prototipar y cuándo parar</h2>
+<p>Prototipar todo es otra forma de no terminar nunca. La guía propone apoyarse en la conocida proporción 80/20: una parte pequeña de las funciones concentra la mayor parte del uso. Tómala como una orientación y comprueba con tus datos cuál es esa parte.</p>
+<p>Una lista breve para elegir:</p>
+<ol type="1">
+<li>Lo que se usa todos los días.</li>
+<li>Lo que, si falla, hace que la persona vuelva al método viejo.</li>
+<li>Lo que el equipo no ha hecho nunca.</li>
+<li>Lo que genera más discusión.</li>
+</ol>
+<p>Para de prototipar cuando ya no aprendes nada que cambie una decisión. Los detalles menores se resuelven durante la construcción.</p>
+<p>Primero recorre la superficie completa sin profundidad, para ver si el conjunto tiene sentido. Después escoge un camino y llévalo hasta el final, con sus errores y excepciones. El Estero hizo primero siete pantallas muy simples y luego una sola tarea completa: tomar un pedido repetido, sin señal, con un producto cambiado.</p>
+<h2 id="movimiento-con-motivo">Movimiento con motivo</h2>
+<p>Las animaciones suelen dejarse para el final o agregarse como adorno. Tienen una función: explicar qué cambió. Una fila que se desliza al borrarse enseña a dónde fue. Un botón que cambia al tocarlo confirma que el sistema recibió la orden.</p>
+<p>Cuanto más corta, mejor. Y respeta a quien configura su dispositivo para reducir el movimiento, porque a algunas personas les provoca mareo.</p>
+<p>Microinteracciones se llama a estos momentos mínimos: silenciar el teléfono, marcar algo como hecho, enviar. La guía les augura un gran futuro. Su valor en un sistema de trabajo se resume en que la persona nunca se quede preguntándose «¿se guardó?».</p>
+<h3 id="para-llevar-a-la-práctica">Para llevar a la práctica</h3>
+<ol type="1">
+<li>Escribe la pregunta que tu próximo prototipo debe responder. Ubícala en el cuadro y quita todo lo que esa pregunta no necesite.</li>
+<li>Prueba una función cara con el mago de Oz durante un día antes de pedir su estimación.</li>
+<li>Haz un prototipo de papel del flujo más discutido de tu proyecto y pruébalo esa misma tarde con dos personas.</li>
+<li>Escribe en la primera pantalla de cada prototipo: «Borrador para probar. Se descartará».</li>
+</ol>
+<section class="lab"><h2 id="laboratorio-6-una-pantalla-que-funciona">Laboratorio 6. Una pantalla que funciona</h2>
+<p><strong>Codex · 60 a 90 minutos · Archivos:</strong> <a href="../laboratorios/escenario.md"><code>escenario.md</code></a>, <a href="../laboratorios/productos.csv"><code>productos.csv</code></a> y <a href="../laboratorios/boceto.png"><code>boceto.png</code></a></p>
+<ol type="1">
+<li>Crea una carpeta nueva y copia en ella solo esos tres archivos. Abre Codex en esa carpeta.</li>
+<li>Pide primero un plan:</li>
+</ol>
+<div class="peticion"><blockquote>
+<p>Lee los tres archivos. Vas a crear un prototipo desechable, en un solo archivo HTML que funcione sin conexión y sin servicios externos. Todavía no escribas código: dime qué entendiste, qué dudas tienes y qué dejarás fuera.</p>
+</blockquote><button type="button">Copiar petición</button></div>
+<ol start="3" type="1">
+<li>Responde sus dudas y encarga la construcción:</li>
+</ol>
+<div class="peticion"><blockquote>
+<p>Constrúyelo. La persona debe poder cumplir el escenario completo. Busca por nombre, apodo o código, sin distinguir mayúsculas ni tildes. Muestra siempre la unidad de venta. Rechaza cantidades negativas o con texto y explica cómo corregirlas. Sin señal, guarda el pedido y dilo. Añade un botón para simular que la señal va y vuelve. Usa grises, etiquetas visibles, contraste alto y botones de al menos 48 píxeles. Al terminar, recorre el escenario tú mismo y dime qué comprobaste y qué no pudiste comprobar.</p>
+</blockquote><button type="button">Copiar petición</button></div>
+<ol start="4" type="1">
+<li>Haz tú el pedido del escenario. El total correcto es <strong>80,65 dólares</strong>.</li>
+<li>Intenta romperlo: busca una palabra que no exista, deja el pedido vacío, escribe −3, corta la señal y recárgalo.</li>
+<li>Compara con <a href="../laboratorios/prototipo_referencia.html"><code>prototipo_referencia.html</code></a>. No tiene que verse igual; tiene que resolver lo mismo.</li>
+</ol>
+<p><strong>Lo lograste si</strong> alguien que no conoce el proyecto termina el pedido sin que le expliques nada.</p>
+</section><nav class="paso" aria-label="Capítulo anterior y siguiente"><a class="ant" href="08-ponerle-piel.html"><small>Anterior</small>Capítulo 8. Ponerle piel</a><a class="sig" href="10-mirar-sin-ayudar.html"><small>Siguiente</small>Capítulo 10. Mirar sin ayudar</a></nav></article></main>
+<footer class="pie oscuro">
+<p>© 2026 Manuel Vega Ulloa. Libro, ilustraciones y laboratorios bajo licencia <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es">CC BY-NC-SA 4.0</a>: puedes copiarlos y adaptarlos si citas al autor, no los vendes y compartes con la misma licencia. <a href="../libro/18-fuentes-y-creditos.html">Fuentes y créditos</a>.</p>
+<p>Distribuidora El Estero, sus personajes y sus cifras son inventados. <a href="https://mangrovex.github.io/">Más proyectos de mangrovex</a>.</p>
+</footer>
+</body>
+</html>
