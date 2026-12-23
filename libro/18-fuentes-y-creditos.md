@@ -32,6 +32,14 @@ Revisadas en diciembre de 2026.
 
 Este libro no reproduce láminas ni fotografías de los materiales de base. Sus ideas se explican con palabras propias y se atribuyen a sus autores. Los dibujos son originales. Distribuidora El Estero, sus personajes y sus cifras son inventados.
 
+## Licencia
+
+© 2026 Manuel Vega Ulloa. Este libro, sus ilustraciones y los laboratorios se publican bajo la licencia [Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es) (CC BY-NC-SA 4.0). Puedes copiarlos y adaptarlos si citas al autor, enlazas la licencia, indicas los cambios, no los usas con fines comerciales y compartes tu versión con la misma licencia.
+
+La licencia no cubre las obras citadas ni las marcas y los nombres de productos, que pertenecen a sus titulares.
+
+La versión publicada y los archivos de los laboratorios están en [github.com/mangrovex/que-funcione-de-verdad](https://github.com/mangrovex/que-funcione-de-verdad).
+
 ---
 
 [← Glosario](17-glosario.md) · [Índice](../README.md)
